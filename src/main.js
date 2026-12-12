@@ -28,11 +28,23 @@ document.querySelector('#app').innerHTML=`
         <li class="nav-item"><a class="nav-link" href="#studio">Studio</a></li>
         <li class="nav-item"><a class="nav-link" href="#files">PDF &amp; PPTX</a></li>
         <li class="nav-item d-none d-sm-block"><a class="nav-link" href="/Image2Other/research/">Research</a></li>
-        <li class="nav-item"><a class="nav-link" href="https://github.com/ceasonen/Image2Other">GitHub</a></li>
+        <li class="nav-item"><a class="nav-link" href="https://github.com/ceasonen/Image2Other">☆ GitHub</a></li>
       </ul>
     </div>
   </nav>
   <header class="masthead">
+      <svg class="curve" viewBox="0 0 240 210" aria-hidden="true" fill="none" stroke="#fee6ff">
+        <path d="M6 169 C126 169 89 39 220 39" stroke-width="3"/>
+        <path d="M6 169H126M89 39H220" opacity=".65"/>
+        <g fill="#ffbd92"><circle cx="126" cy="169" r="5"/><circle cx="89" cy="39" r="5"/></g>
+        <g fill="#846db9" stroke-width="2"><rect x="1" y="164" width="10" height="10"/><rect x="215" y="34" width="10" height="10"/></g>
+      </svg>
+      <svg class="curve mirror" viewBox="0 0 240 210" aria-hidden="true" fill="none" stroke="#fee6ff">
+        <path d="M6 169 C126 169 89 39 220 39" stroke-width="3"/>
+        <path d="M6 169H126M89 39H220" opacity=".65"/>
+        <g fill="#ffbd92"><circle cx="126" cy="169" r="5"/><circle cx="89" cy="39" r="5"/></g>
+        <g fill="#846db9" stroke-width="2"><rect x="1" y="164" width="10" height="10"/><rect x="215" y="34" width="10" height="10"/></g>
+      </svg>
     <div class="container px-4 px-lg-5 h-100">
       <div class="row gx-4 gx-lg-5 h-100 align-items-center justify-content-center text-center">
         <div class="col-lg-9 align-self-end">
@@ -43,7 +55,7 @@ document.querySelector('#app').innerHTML=`
           <p class="masthead-lead mb-4">Turn a PNG into editable SVG or PowerPoint. Convert images and work with PDFs in your browser.</p>
           <div class="masthead-actions d-flex flex-wrap justify-content-center gap-2">
             <button type="button" class="btn btn-primary btn-xl" id="hero-upload">${icon('upload')} Open an image</button>
-            <button type="button" class="btn btn-outline-light btn-xl" id="try-sample">Try a sample</button>
+            <button type="button" class="btn btn-outline-light btn-xl" id="try-sample">Try a sample ↗</button>
           </div>
         </div>
       </div>
